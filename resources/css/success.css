@@ -1,0 +1,64 @@
+.success-wrapper {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--base-color);
+    color: var(--text-color);
+}
+
+.success-card {
+    background-color: var(--base-variant);
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+.success-icon {
+    margin-bottom: 20px;
+}
+
+.success-icon svg {
+    width: 80px;
+    height: 80px;
+}
+
+.success-card h1 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+.success-message {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.success-details p {
+    font-size: 0.95rem;
+    margin: 5px 0;
+    color: var(--secondary-text);
+}
+
+.action-buttons {
+    margin-top: 25px;
+}
+
+.action-buttons .btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 8px;
+    background-color: var(--accent-color);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.action-buttons .btn:hover {
+    background-color: var(--primary-color);
+}

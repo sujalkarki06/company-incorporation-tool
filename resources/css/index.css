@@ -1,0 +1,72 @@
+/* Landing page container */
+.landing-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    min-height: 80vh;
+    gap: 40px;
+}
+
+/* Left section */
+.landing-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.landing-left h1 {
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+.landing-left p {
+    font-size: 1.2rem;
+    color: var(--secondary-text);
+}
+
+/* Start button */
+.start-btn {
+    width: fit-content;
+    padding: 12px 30px;
+    font-size: 1rem;
+    text-decoration: none;
+    color: white;
+    background-color: var(--accent-color);
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background-color: #0056cc;
+}
+
+/* Right section */
+.landing-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.landing-right img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Responsive for smaller screens */
+@media screen and (max-width: 900px) {
+    .landing-container {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .landing-left h1 {
+        font-size: 2rem;
+    }
+
+    .landing-left p {
+        font-size: 1rem;
+    }
+}

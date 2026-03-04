@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    background-color: var(--base-variant);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+header .company-name {
+    margin-right: auto;
+}
+
+.company-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-color);
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.company-name:hover {
+    color: var(--accent-color);
+}
+
+.main-content {
+    flex: 1;
+}
+
+footer {
+    width: 100%;
+    background-color: var(--base-variant);
+    padding: 20px 0;
+    text-align: center;
+    color: var(--secondary-text);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--primary-color);
+}

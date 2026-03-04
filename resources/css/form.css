@@ -1,0 +1,59 @@
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+/* Full page wrapper */
+.form-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;   /* horizontal */
+    align-items: center;       /* vertical */
+}
+
+/* Form box */
+.content {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 12px;
+    background: var(--base-variant);
+    box-shadow: 0 10px 25px var(--primary-color);
+}
+
+/* Form groups */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Inputs */
+.form-box {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: var(--base-color);
+    color: var(--text-color);
+}
+
+/* Button */
+.btn {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Error */
+.error-message {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    display: block;
+}
