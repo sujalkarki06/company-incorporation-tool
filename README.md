@@ -22,8 +22,8 @@ Features include:
 
 2. Clone the repository
 
-git clone https://github.com/sujalkarki06/company-incorporation-tool.git
-cd company-incorporation-tool
+- git clone https://github.com/sujalkarki06/company-incorporation-tool.git
+- cd company-incorporation-tool
 
 3. Install PHP dependencies: composer install
 4. Configure environment:
