@@ -30,11 +30,16 @@ cd company-incorporation-tool
 -Update database credentials in .env file:
 
 	DB_CONNECTION=MySQL
+
 	DB_HOST=127.0.0.1
-	DB_PORT=3306
-	DB_DATABASE=company_incorporation
-	DB_USERNAME=root
-	DB_PASSWORD=
+
+    DB_PORT=3306
+	
+    DB_DATABASE=company_incorporation
+	
+    DB_USERNAME=root
+	
+    DB_PASSWORD=
 
 - Generate Laravel app key: php artisan key:generate
 5. Run migrations: php artisan migrate
